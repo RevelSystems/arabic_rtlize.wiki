@@ -1,1 +1,1 @@
-Hacked by XYZ ( Takeovered)
+Welcome to Revel!
